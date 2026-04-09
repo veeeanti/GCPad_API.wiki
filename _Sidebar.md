@@ -4,7 +4,7 @@ This is the documentation hub for the GCPad API project.
 
 ## Getting Started
 
-- **[Home](Home.md)** - Main documentation 
+- **[Home](wiki)** - Main documentation 
 - **[Building](Building.md)** - Build instructions for Windows and Linux
 - **[Quick Start](Quick-Start.md)** - Get up and running in 5 minutes
 
