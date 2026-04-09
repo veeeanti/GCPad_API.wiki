@@ -60,7 +60,7 @@ cmake --build build --config Release
 
 | Option | Default | Description |
 |--------|---------|-------------|
-| `GCPAD_BUILD_FRONTEND` | ON (Windows) | Build console frontend |
+| `GCPAD_BUILD_FRONTEND_CMD` | ON (Windows) | Build console frontend |
 | `GCPAD_BUILD_FRONTEND_GUI` | ON | Build GUI frontend |
 | `GCPAD_BUILD_REMAP` | ON | Build input remapper |
 
